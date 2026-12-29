@@ -6,6 +6,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -14,6 +15,7 @@ body {
   color: #ffffff;
   font-family: 'Plus Jakarta Sans', Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
 a {
@@ -1057,13 +1059,23 @@ footer {
 
 @media (max-width: 760px) {
   .navbar {
-    top: 12px;
+    top: 10px;
     width: 94%;
-    padding: 10px 14px;
+    padding: 8px 12px 8px 16px;
+    gap: 10px;
   }
 
   .navbar.scrolled {
-    padding: 12px 5%;
+    padding: 10px 5%;
+  }
+
+  .brand-logo {
+    height: 28px;
+  }
+
+  .btn-sm {
+    padding: 8px 14px;
+    font-size: 12px;
   }
 
   .nav {
@@ -1073,21 +1085,22 @@ footer {
   .nav.open {
     display: flex;
     position: absolute;
-    top: 68px;
+    top: 62px;
     left: 0;
     right: 0;
     background: #141414;
     border: 1px solid #2e2e2e;
-    border-radius: 20px;
-    padding: 14px;
+    border-radius: 18px;
+    padding: 12px;
     flex-direction: column;
     align-items: stretch;
-    gap: 6px;
+    gap: 4px;
   }
 
   .nav.open a {
-    padding: 12px 16px;
+    padding: 11px 14px;
     border-radius: 12px;
+    font-size: 14px;
   }
 
   .nav.open a:hover {
@@ -1096,37 +1109,216 @@ footer {
 
   .menu-toggle {
     display: inline-flex;
+    width: 36px;
+    height: 36px;
   }
 
   .hero {
-    min-height: 620px;
-    padding: 110px 6% 100px;
+    min-height: 100svh;
+    max-height: none;
+    padding: 96px 5% 88px;
+  }
+
+  .graphic {
+    font-size: clamp(100px, 28vw, 170px);
+  }
+
+  .location-line {
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    margin-bottom: 14px;
+  }
+
+  h1 {
+    font-size: clamp(38px, 10.8vw, 54px);
+    margin-bottom: 14px;
+  }
+
+  h2,
+  .story-title,
+  .branch-text h2 {
+    font-size: clamp(32px, 8.8vw, 46px);
+    margin-bottom: 12px;
+  }
+
+  .hero-subtitle {
+    font-size: 14.5px;
+    line-height: 1.55;
+    margin-bottom: 24px;
+  }
+
+  .hero-cta {
+    width: 100%;
+    max-width: 300px;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
+    padding: 13px 20px;
+    font-size: 14px;
   }
 
   .hero-footer-bar {
+    bottom: 16px;
     flex-direction: column;
-    gap: 12px;
+    gap: 10px;
+  }
+
+  .hero-bottom {
+    font-size: 12px;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .marquee-strip {
+    padding: 16px 0;
+    margin-bottom: 24px;
+  }
+
+  .marquee-item {
+    font-size: 18px;
+    gap: 18px;
+    padding-right: 18px;
+  }
+
+  .story-split {
+    min-height: auto;
+  }
+
+  .story-image-col {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+    max-height: 280px;
+  }
+
+  .story-content-col {
+    padding: 36px 5%;
+  }
+
+  .story-text,
+  .section-lead {
+    font-size: 14.5px;
+    line-height: 1.6;
   }
 
   .section-block,
   .branch-section {
-    padding: 64px 6%;
+    padding: 52px 5%;
+  }
+
+  .branch-zigzag {
+    gap: 44px;
+  }
+
+  .branch-row {
+    gap: 22px;
+  }
+
+  .branch-media {
+    aspect-ratio: 16 / 10;
+    max-height: 260px;
+  }
+
+  .cards {
+    margin-top: 28px;
+    gap: 18px;
+  }
+
+  .plan-card {
+    padding: 24px 20px;
+    border-radius: 18px;
+  }
+
+  .plan-card h3 {
+    font-size: 28px;
+  }
+
+  .plan-price strong {
+    font-size: 40px;
+  }
+
+  .plan-desc,
+  .plan-features li {
+    font-size: 13.5px;
+  }
+
+  .hours-grid {
+    margin-top: 28px;
+    gap: 14px;
+  }
+
+  .hour-card {
+    padding: 20px;
+  }
+
+  .hour-time {
+    font-size: 28px;
+  }
+
+  .review-arc-stage {
+    margin-top: 32px;
+  }
+
+  .review-arc-track {
+    height: 310px;
   }
 
   .review-card {
-    padding: 28px 22px;
+    padding: 24px 18px;
   }
 
-  .wa-form {
-    padding: 24px 20px;
+  .review-quote {
+    font-size: 14.5px;
+    line-height: 1.55;
+    margin-bottom: 16px;
   }
 
   .cta-full {
-    padding: 76px 6%;
+    min-height: 320px;
+    padding: 56px 5%;
+  }
+
+  .cta-inner p {
+    font-size: 14.5px;
+    margin-bottom: 22px;
+  }
+
+  .form-shell {
+    gap: 28px;
+  }
+
+  .wa-form {
+    padding: 22px 18px;
+    gap: 16px;
   }
 
   footer {
     flex-direction: column;
-    padding: 24px 6%;
+    align-items: center;
+    text-align: center;
+    padding: 22px 5%;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 400px) {
+  .brand-logo {
+    height: 23px;
+  }
+
+  .btn-sm {
+    padding: 7px 10px;
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  .review-arc-track {
+    height: 340px;
   }
 }
